@@ -1,0 +1,35 @@
+| **系统设置** | com.android.settings | 设置 | ✅ |
+| **系统界面** | com.android.systemui | 状态栏/通知栏 | ✅ |
+| **电话拨号** | com.android.dialer | 拨号 | ✅ |
+| **电话服务** | com.android.phone | 电话管理 | ✅ |
+| **短信** | com.android.mms | 短信 | ✅ |
+| **相机** | com.android.camera | 相机 | ✅ |
+| **相册** | com.android.gallery3d | 相册 | ✅ |
+| **浏览器** | com.android.browser | 浏览器 | ✅ |
+| **音乐** | com.android.music | 音乐播放器 | ✅ |
+| **时钟** | com.android.clock / com.transsion.deskclock | 时钟/闹钟 | ✅ |
+| **日历** | com.android.calendar / com.transsion.calendar | 日历 | ✅ |
+| **联系人** | com.android.contacts | 联系人 | ✅ |
+| **文件管理** | com.android.filemanager / com.transsion.filemanagerx | 文件管理 | ✅ |
+| **录音** | com.android.soundrecorder / com.transsion.soundrecorder | 录音机 | ✅ |
+| **主题** | com.android.thememanager / com.transsion.theme | 主题管理 | ✅ |
+| **系统更新** | com.android.updater / com.transsion.systemupdate | 系统更新 | ✅ |
+| **应用商店** | com.android.vending | Google Play | ✅ |
+| **邮箱** | com.android.email | 邮箱 | ✅ |
+| **计算器** | com.transsion.calculator | 计算器 | ✅ |
+| **指南针** | com.transsion.compass | 指南针 | ✅ |
+| **录音机** | com.transsion.soundrecorder | 录音机 | ✅ |
+| **游戏空间** | com.transsion.gamespace.app | 游戏模式 | ✅ |
+| **手机管家** | com.transsion.phonemanager | 手机管家 | ✅ |
+| **应用锁** | com.transsion.applock | 应用锁 | ✅ |
+| **全局搜索** | com.transsion.globalsearch | 全局搜索 | ✅ |
+| **屏幕录制** | com.transsion.screenrecorder | 录屏 | ✅ |
+| **健康** | com.transsion.healthlife | 健康应用 | ✅ |
+| **启动器** | com.transsion.launcher3 | 桌面启动器 | ✅ |
+| **语音助手** | com.transsion.aivoiceassistant | 语音助手 | ✅ |
+| **云服务** | com.transsion.cloudserver | 云服务 | ✅ |
+| **双开** | com.transsion.dualapp | 应用双开 | ✅ |
+| **笔记** | com.transsion.notebook | 笔记 | ✅ |
+| **传输** | com.transsion.airtransfer | 文件传输 | ✅ |
+| **收音机** | com.transsion.fmradio | FM收音机 | ✅ |
+| **翻译** | com.zaz.translate | 翻译 | ✅ |
